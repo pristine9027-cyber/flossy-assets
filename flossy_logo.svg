@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1f3a"/>
+      <stop offset=".55" stop-color="#143a66"/>
+      <stop offset="1" stop-color="#1b4e8a"/>
+    </linearGradient>
+    <linearGradient id="tooth" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#dbe7f4"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".75" cy=".2" r=".8">
+      <stop offset="0" stop-color="#60a5fa" stop-opacity=".45"/>
+      <stop offset="1" stop-color="#60a5fa" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect x="4" y="4" width="112" height="112" rx="27" fill="url(#bg)"/>
+  <rect x="4" y="4" width="112" height="112" rx="27" fill="url(#glow)"/>
+  <ellipse cx="60" cy="99" rx="25" ry="4.5" fill="#06101f" opacity=".35"/>
+  <path d="M60 18 C38 18 26 34 28.5 54 C30 67 35 75 37.5 86 C40 97 54 97.5 55 84.5 C55.7 76.5 57.5 71 60 71 C62.5 71 64.3 76.5 65 84.5 C66 97.5 80 97 82.5 86 C85 75 90 67 91.5 54 C94 34 82 18 60 18 Z"
+        fill="url(#tooth)"/>
+  <circle cx="49" cy="47" r="3.6" fill="#0f2c4d"/>
+  <circle cx="71" cy="47" r="3.6" fill="#0f2c4d"/>
+  <circle cx="50.3" cy="45.8" r="1.1" fill="#ffffff"/>
+  <circle cx="72.3" cy="45.8" r="1.1" fill="#ffffff"/>
+  <path d="M51 56 Q60 64 69 56" fill="none" stroke="#0f2c4d" stroke-width="3" stroke-linecap="round"/>
+  <path d="M6 80 C22 64 34 90 60 83 C86 76 96 62 114 74"
+        fill="none" stroke="#f59e0b" stroke-width="4" stroke-linecap="round" opacity=".95"/>
+  <path d="M30 76 a4.5 4.5 0 1 0 6 6" fill="none" stroke="#f59e0b" stroke-width="4" stroke-linecap="round"/>
+  <path d="M93 27 l2.2 5 5 2.2 -5 2.2 -2.2 5 -2.2 -5 -5 -2.2 5 -2.2 Z" fill="#ffffff" opacity=".9"/>
+</svg>
